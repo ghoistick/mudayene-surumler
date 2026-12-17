@@ -37,4 +37,4 @@ politikası geçerlidir.
 
 ## İletişim
 
-Sorular için: sato.mircu@gmail.com
+Sorular için: mudayene@gmail.com
